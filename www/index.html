@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>ECHO-9</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- Верхняя панель управления -->
+    <div id="top-hud">
+      <div class="hud-left">
+        <button id="btn-tablet" class="hud-btn">📋 ЖУРНАЛ</button>
+        <button id="btn-scan" class="hud-btn">👁️ СКАН</button>
+        <button id="btn-sound" class="hud-btn">🔇 ЗВУК</button>
+      </div>
+
+      <div id="era-badge" class="era-present">НАСТОЯЩЕЕ // СЕКТОР 01: КРИО-ДОК</div>
+
+      <div class="hud-right">
+        <button id="btn-chrono" class="chrono-btn" disabled>⏳ ХРОНО-СДВИГ</button>
+      </div>
+    </div>
+
+    <!-- Нижний инвентарь -->
+    <div id="inventory-bar">
+      <div id="inventory-slots"></div>
+    </div>
+
+    <!-- Модальное окно: Бортовой планшет Кассиана -->
+    <div id="tablet-modal" class="modal hidden">
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <span>ТЕРМИНАЛ КАССИАНА // БАЗА УЛИК И СЕКТОР-КАРТА</span>
+          <button id="close-tablet" class="close-btn">[ X ]</button>
+        </div>
+        <div id="tablet-tabs">
+          <button class="tab-btn active" data-tab="clues">УЛИКИ И ЗАПИСИ</button>
+          <button class="tab-btn" data-tab="map">КАРТА КОМПЛЕКСА</button>
+          <button class="tab-btn" data-tab="system">СИСТЕМА</button>
+        </div>
+        <div id="tablet-content"></div>
+      </div>
+    </div>
+
+    <!-- Модальное окно: Мини-игры и терминалы -->
+    <div id="puzzle-modal" class="modal hidden">
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <span id="puzzle-title">СИСТЕМНЫЙ ТЕРМИНАЛ</span>
+          <button id="close-puzzle" class="close-btn">[ X ]</button>
+        </div>
+        <div id="puzzle-body"></div>
+      </div>
+    </div>
+
+    <!-- Финальный экран концовки -->
+    <div id="ending-modal" class="modal hidden">
+      <div class="terminal-window ending-box">
+        <div class="terminal-header">
+          <span id="ending-code">ПРОТОКОЛ ЗАВЕРШЕН</span>
+        </div>
+        <h2 id="ending-title"></h2>
+        <p id="ending-desc"></p>
+        <button id="btn-restart" class="term-btn">НАЧАТЬ НОВЫЙ ЦИКЛ</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="audio.js"></script>
+  <script src="tablet.js"></script>
+  <script src="puzzles.js"></script>
+  <script src="sectors_1_2.js"></script>
+  <script src="sectors_3_4_5.js"></script>
+  <script src="core.js"></script>
+</body>
+</html>
