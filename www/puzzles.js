@@ -143,7 +143,7 @@ const PuzzleSystem = {
   // СЕКТОР 4: Балансировка стержней Геотермального Реактора
   // Нужно выставить все 3 контура в значение 50% (зеленая зона)
   openReactorPuzzle(flags, onComplete) {
-    let rods =; // Шаг изменения связан между стержнями
+    let rods =;
     const renderUI = () => {
       const balanced = rods.every(v => v === 50);
       this.openModal('ГЕОТЕРМАЛЬНЫЙ РЕАКТОР // СТАБИЛИЗАЦИЯ КОНТУРОВ', `
