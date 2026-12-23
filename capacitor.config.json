@@ -1,0 +1,11 @@
+{
+  "appId": "com.echo9.adventure",
+  "appName": "ECHO-9",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#06090c"
+  }
+}
